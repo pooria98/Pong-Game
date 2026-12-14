@@ -159,7 +159,7 @@ export class Game {
     ctx.stroke();
     ctx.setLineDash([]);
     // Player score
-    ctx.font = "100px monospace";
+    ctx.font = "100px Pixeled";
     ctx.fillStyle = "#555";
     ctx.fillText(
       this.player.score.toString(),
@@ -167,7 +167,7 @@ export class Game {
       this.height / 2,
     );
     // Opponent score
-    ctx.font = "100px monospace";
+    ctx.font = "100px Pixeled";
     ctx.fillStyle = "#555";
     ctx.fillText(
       this.opponent.score.toString(),
